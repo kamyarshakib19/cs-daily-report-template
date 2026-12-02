@@ -72,8 +72,8 @@ amade shodan baraye jalase fani va sherkat dar oon.
 
 ---
 
-### چهارشنبه (13 - 08 - 05)
-- **ساعت کاری امروز:** 0
+### چهارشنبه (11 - 08 - 05)
+- **ساعت کاری امروز:** 3
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
 
@@ -83,7 +83,7 @@ amade shodan baraye jalase fani va sherkat dar oon.
 
 **گزارش توصیفی:**
 
-کاری نکردم
+file eraee ro baraye farda amade kardam.
 
 <br>
 
