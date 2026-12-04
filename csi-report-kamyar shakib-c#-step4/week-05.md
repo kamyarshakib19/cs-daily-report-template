@@ -142,8 +142,8 @@ eraee va study item 4.
 
 ---
 
-### جمعه (15 - 08 - 05)
-- **ساعت کاری امروز:** 3
+### جمعه (13 - 08 - 05)
+- **ساعت کاری امروز:** 00:30
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
 
@@ -153,7 +153,20 @@ eraee va study item 4.
 
 **گزارش توصیفی:**
 
-دیدن ویدیوی دوم دوره کوچینگ و نوشتن ریپورت و ست کردن جلسه
+fix kardan dore full stack ai enginier va upload va post eraee.
+
+
+#### 📋 تسک [9] : Hold your live presentation on LinkedIn.
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/1326872711/14240 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/ek9U5265 |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2128871029296726423 |
+
+</div>
 
 <br>
 
