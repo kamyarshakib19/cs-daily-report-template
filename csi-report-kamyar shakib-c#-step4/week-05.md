@@ -172,7 +172,7 @@ fix kardan dore full stack ai enginier va upload va post eraee.
 
 ---
 
-### شنبه (16 - 08 - 05)
+### شنبه (14 - 08 - 05)
 - **ساعت کاری امروز:** 0
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
@@ -185,7 +185,7 @@ fix kardan dore full stack ai enginier va upload va post eraee.
 
 (چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
 
-کاری نکردم
+kari nakardam.
 
 <br>
 
