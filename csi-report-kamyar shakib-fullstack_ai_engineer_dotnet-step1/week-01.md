@@ -2,7 +2,7 @@
      برای هفته‌ی جدید، از روی week-template.md کپی گرفته و با نام week-02.md (یا week-03.md و ...) ذخیره کنید و عنوان شماره هفته را تغییر دهید.
      پوشه استپ را در ریشه ریپو نگه دارید تا مسیر آیکون‌ها به درستی لود شود. -->
 
-# گزارش روزانه کارآموزی CS - استپ X - هفته ۱
+# گزارش روزانه کارآموزی CS - استپ 1 - هفته ۱
 
 ## اطلاعات کارآموز
 
@@ -12,10 +12,10 @@
 | ------------------------- | ----------------- |
 | kamyar           | [نام شما]         |
 | parvane Beiglou        | [نام کوردیناتور]  |
-| 4           | استپ [شماره]      |
+| 1           | استپ [شماره]      |
 | https://github.com/cs-internship/cs-internship-spec/blob/master/courses/csharp/03-Generics.md        | [لینک را اینجا قرار دهید] |
-| 25     | [xx] ساعت         |
-| 12 ابان    | روز-ماه-سال        |
+| 5     | [xx] ساعت         |
+| 3 dey    | روز-ماه-سال        |
 
 </div>
 
@@ -39,14 +39,14 @@
 </div>
 ```
 
-### دوشنبه (11 - 08 - 05)
+### دوشنبه (16 - 09 - 05)
 - **ساعت کاری امروز:** 0
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [خیر]
 
 **جلسات:**
 
-جلسه عملیاتی رو شرکت کردم
+jalasee e sherkat nakardam
 
 **گزارش توصیفی:**
 
@@ -56,7 +56,7 @@
 
 ---
 
-### سه‌شنبه (12 - 08 - 05)
+### سه‌شنبه (17 - 09 - 05)
 - **ساعت کاری امروز:** 0
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
@@ -72,8 +72,8 @@
 
 ---
 
-### چهارشنبه (13 - 08 - 05)
-- **ساعت کاری امروز:** 0
+### چهارشنبه (18 - 09 - 05)
+- **ساعت کاری امروز:** 2
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
 
@@ -89,8 +89,8 @@
 
 ---
 
-### پنج‌شنبه (14 - 08 - 05)
-- **ساعت کاری امروز:** 2.5
+### پنج‌شنبه (19 - 09 - 05)
+- **ساعت کاری امروز:** 5
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
 
@@ -100,8 +100,43 @@
 
 **گزارش توصیفی:**
 
-دیدن ویدیوی اول دوره کوچینگ و نوشتن ریپورت و ست کردن جلسه
+kar haye marbot be c# ro anjam dadam.
 
+#### 📋 آیتم [4] : C# book, chapter 6 : Inheritance
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/41 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://x.com/kamyar_sha/status/2130949558457045242 |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://lnkd.in/p/e_tjNQug |
+
+</div>
+
+ #### 📋 آیتم [5] : Covariant and Contravariant (Dot Philosophy)
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/42 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://x.com/kamyar_sha/status/2130976839598489653 |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://lnkd.in/p/eZyXqYa8 |
+
+</div>
+
+#### 📋 تسک [7] : Project: Animal Hierarchy with Covariance and Contravariance
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/43 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://x.com/kamyar_sha/status/2130993331207327815 |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://lnkd.in/p/eyYnepVr |
+
+</div>
 <br>
 
 ---
