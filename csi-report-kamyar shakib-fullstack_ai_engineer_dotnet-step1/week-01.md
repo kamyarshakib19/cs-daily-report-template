@@ -213,7 +213,7 @@ yek saat az video marbot be ai haro az andre didam.
 
 ---
 
-### یکشنبه (17 - 08 - 05)
+### یکشنبه (21 - 09 - 05)
 - **ساعت کاری امروز:** 2
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
@@ -224,21 +224,19 @@ yek saat az video marbot be ai haro az andre didam.
 
 **گزارش توصیفی:**
 
-شروع فصل 5 کتاب.
+videoye andrej  ro kamel didam va barash post neveshtam.
 
-```markdown
-#### 📋 تسک / آیتم [1] : C# book, chapter 5: Collections
+#### 📋 study [1] : Explore the text, file, image, model-selection, temporary-chat, canvas or workspace, guided-learning(StudyMode), and deep-research capabilities available in AI tools of your choice. Record which tools and features are available, how they work, and which learning or productivity goals each one supports. (How I use LLMs)
 
 <div dir="rtl">
 
 | شبکه اجتماعی | لینک |
 | --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/1326872711/14166 |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/e2YYUZM9 |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2119323493234020515 |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://lnkd.in/p/eE572DJk |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://t.me/c/5600839427/55 |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2132081261401288736 |
 
 </div>
-```
 
 <br>
 
@@ -250,7 +248,7 @@ yek saat az video marbot be ai haro az andre didam.
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | xx از xx ساعت |
+| **مجموع ساعات این هفته** | 5 از 14 ساعت |
 | **رضایت کلی** | [XX]% |
 
 </div>
