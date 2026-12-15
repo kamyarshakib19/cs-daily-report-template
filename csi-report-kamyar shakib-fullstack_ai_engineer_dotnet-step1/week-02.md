@@ -80,8 +80,8 @@ task haye genereal ai ro anjam dadam.
 
 ---
 
-### سه‌شنبه (17 - 09 - 05)
-- **ساعت کاری امروز:** 0
+### سه‌شنبه (23 - 09 - 05)
+- **ساعت کاری امروز:** 1
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
 
@@ -91,7 +91,33 @@ task haye genereal ai ro anjam dadam.
 
 **گزارش توصیفی:**
 
-کاری نکردم
+task haye general ai ro anjam dadam.
+
+#### 📋آیتم [4] : Run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks (Gemini Deep Research (10:33), Gemini Deep Research guide, ChatGPT Deep Research, ChatGPT Deep Research guide, Lateral reading, Evaluation best practices)
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/60 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/ey5t5WAG |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2132807213471461447 |
+
+</div>
+
+#### task [12] : At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.
+For more details about the live presentation, please check "Delivering an Online Presentation".
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/59 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eBkReStn |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2132800127152832943 |
+
+</div>
+
 <br>
 
 ---
