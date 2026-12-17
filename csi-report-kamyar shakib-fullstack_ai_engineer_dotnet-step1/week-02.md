@@ -139,7 +139,7 @@ For more details about the live presentation, please check "Delivering an Online
 
 ---
 
-### پنج‌شنبه (19 - 09 - 05)
+### پنج‌شنبه (25 - 09 - 05)
 - **ساعت کاری امروز:** 5
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
@@ -150,7 +150,19 @@ For more details about the live presentation, please check "Delivering an Online
 
 **گزارش توصیفی:**
 
-kar haye marbot be c# ro anjam dadam.
+css ro dar bakhsh frontend jolo raftam.
+
+#### 📋  / آیتم [1] : Apply CSS selectors, inheritance, units, colors, typography, spacing, borders, and the box model (CSS Tutorial, CSS Reference)
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/72 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eNNbnSGr |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2133491717030445466 |
+
+</div>
 
 #### 📋 آیتم [4] : C# book, chapter 6 : Inheritance
 
