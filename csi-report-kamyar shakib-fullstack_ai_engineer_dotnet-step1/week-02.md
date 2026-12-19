@@ -203,73 +203,35 @@ css ro dar bakhsh frontend jolo raftam.
 
 ---
 
-### جمعه (20 - 09 - 05)
-- **ساعت کاری امروز:** 5
+### جمعه (26 - 09 - 05)
+- **ساعت کاری امروز:** 0
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
 
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+hich kari nakardam.
 
 **گزارش توصیفی:**
 
-tamam task haye zir ro anjam dadam
-
- #### 📋 آیتم [1] : Demonstrate HTML document structure, semantic elements, headings, links, lists, forms, and accessible content organization (HTML Tutorial)
-
-<div dir="rtl">
-
-| شبکه اجتماعی | لینک |
-| --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/45 |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eY6mG5pj |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2131291235860258928 |
-
-</div>
-
- #### 📋 task [9] : Create an AI Foundations Pack
-
-<div dir="rtl">
-
-| شبکه اجتماعی | لینک |
-| --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/46 |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eNEwau79 |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2131301457286865317 |
-
-</div>
-
- #### 📋 task [10] : Start Your Own Project (Part A)
-
-<div dir="rtl">
-
-| شبکه اجتماعی | لینک |
-| --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/49 |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/ewne-7af |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2131503702422802790 |
-
-</div>
+hich kari nakardam.
 
 <br>
 
 ---
 
 ### شنبه (20 - 09 - 05)
-- **ساعت کاری امروز:** 1
+- **ساعت کاری امروز:** 1/4
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
 
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+jalase fani sherkat kardam.
 
 **گزارش توصیفی:**
 
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
-
-yek saat az video marbot be ai haro az andre didam.
+jalase fani sherkat kardam.
 
 <br>
 
