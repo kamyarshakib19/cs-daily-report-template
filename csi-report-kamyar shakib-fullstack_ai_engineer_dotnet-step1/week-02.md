@@ -220,7 +220,7 @@ hich kari nakardam.
 
 ---
 
-### شنبه (20 - 09 - 05)
+### شنبه (27 - 09 - 05)
 - **ساعت کاری امروز:** 1/4
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
@@ -237,8 +237,8 @@ jalase fani sherkat kardam.
 
 ---
 
-### یکشنبه (21 - 09 - 05)
-- **ساعت کاری امروز:** 2
+### یکشنبه (28 - 09 - 05)
+- **ساعت کاری امروز:** 0
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
 
@@ -248,19 +248,7 @@ jalase fani sherkat kardam.
 
 **گزارش توصیفی:**
 
-videoye andrej  ro kamel didam va barash post neveshtam.
-
-#### 📋 study [1] : Explore the text, file, image, model-selection, temporary-chat, canvas or workspace, guided-learning(StudyMode), and deep-research capabilities available in AI tools of your choice. Record which tools and features are available, how they work, and which learning or productivity goals each one supports. (How I use LLMs)
-
-<div dir="rtl">
-
-| شبکه اجتماعی | لینک |
-| --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://lnkd.in/p/eE572DJk |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://t.me/c/5600839427/55 |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2132081261401288736 |
-
-</div>
+hich kari nakardam.
 
 <br>
 
