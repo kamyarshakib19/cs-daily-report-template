@@ -39,7 +39,7 @@
 </div>
 ```
 
-### دوشنبه (22 - 09 - 05)
+### دوشنبه (23 - 09 - 05)
 - **ساعت کاری امروز:** 2
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [خیر]
@@ -80,7 +80,7 @@ task haye genereal ai ro anjam dadam.
 
 ---
 
-### سه‌شنبه (23 - 09 - 05)
+### سه‌شنبه (24 - 09 - 05)
 - **ساعت کاری امروز:** 1
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
@@ -122,7 +122,7 @@ For more details about the live presentation, please check "Delivering an Online
 
 ---
 
-### چهارشنبه (24 - 09 - 05)
+### چهارشنبه (25 - 09 - 05)
 - **ساعت کاری امروز:** 0
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
@@ -139,7 +139,7 @@ For more details about the live presentation, please check "Delivering an Online
 
 ---
 
-### پنج‌شنبه (25 - 09 - 05)
+### پنج‌شنبه (26 - 09 - 05)
 - **ساعت کاری امروز:** 5
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
@@ -164,46 +164,11 @@ css ro dar bakhsh frontend jolo raftam.
 
 </div>
 
-#### 📋 آیتم [4] : C# book, chapter 6 : Inheritance
-
-<div dir="rtl">
-
-| شبکه اجتماعی | لینک |
-| --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/41 |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://x.com/kamyar_sha/status/2130949558457045242 |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://lnkd.in/p/e_tjNQug |
-
-</div>
-
- #### 📋 آیتم [5] : Covariant and Contravariant (Dot Philosophy)
-
-<div dir="rtl">
-
-| شبکه اجتماعی | لینک |
-| --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/42 |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://x.com/kamyar_sha/status/2130976839598489653 |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://lnkd.in/p/eZyXqYa8 |
-
-</div>
-
-#### 📋 تسک [7] : Project: Animal Hierarchy with Covariance and Contravariance
-
-<div dir="rtl">
-
-| شبکه اجتماعی | لینک |
-| --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/43 |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://x.com/kamyar_sha/status/2130993331207327815 |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://lnkd.in/p/eyYnepVr |
-
-</div>
 <br>
 
 ---
 
-### جمعه (26 - 09 - 05)
+### جمعه (27 - 09 - 05)
 - **ساعت کاری امروز:** 0
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
@@ -220,8 +185,8 @@ hich kari nakardam.
 
 ---
 
-### شنبه (27 - 09 - 05)
-- **ساعت کاری امروز:** 1/4
+### شنبه (28 - 09 - 05)
+- **ساعت کاری امروز:** 00:30
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
 
@@ -237,7 +202,7 @@ jalase fani sherkat kardam.
 
 ---
 
-### یکشنبه (28 - 09 - 05)
+### یکشنبه (29 - 09 - 05)
 - **ساعت کاری امروز:** 0
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
@@ -248,7 +213,7 @@ jalase fani sherkat kardam.
 
 **گزارش توصیفی:**
 
-hich kari nakardam.
+kari nakardam.
 
 <br>
 
@@ -260,7 +225,7 @@ hich kari nakardam.
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 5 از 14 ساعت |
-| **رضایت کلی** | [XX]% |
+| **مجموع ساعات این هفته** | 5 از 8 ساعت |
+| **رضایت کلی** | [0]% |
 
 </div>
