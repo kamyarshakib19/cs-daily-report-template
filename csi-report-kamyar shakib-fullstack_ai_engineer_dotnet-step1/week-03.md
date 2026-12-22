@@ -56,8 +56,8 @@ kari nakardam jalase amaliati ro ham sherkat nakardam.
 
 ---
 
-### سه‌شنبه (23 - 09 - 05)
-- **ساعت کاری امروز:** 1
+### سه‌شنبه (02 - 10 - 05)
+- **ساعت کاری امروز:** 3
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
 
@@ -67,32 +67,65 @@ kari nakardam jalase amaliati ro ham sherkat nakardam.
 
 **گزارش توصیفی:**
 
-task haye general ai ro anjam dadam.
+task haye baghimonde ro anjam dadam.
 
-#### 📋آیتم [4] : Run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks (Gemini Deep Research (10:33), Gemini Deep Research guide, ChatGPT Deep Research, ChatGPT Deep Research guide, Lateral reading, Evaluation best practices)
-
-<div dir="rtl">
-
-| شبکه اجتماعی | لینک |
-| --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/60 |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/ey5t5WAG |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2132807213471461447 |
-
-</div>
-
-#### task [12] : At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.
-For more details about the live presentation, please check "Delivering an Online Presentation".
+#### 📋 task [10] : After thoroughly reviewing the "Technical Assistant Role" document, submit your request to serve as a Level 1 Technical Assistant.
 
 <div dir="rtl">
 
 | شبکه اجتماعی | لینک |
 | --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/59 |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eBkReStn |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2132800127152832943 |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/81 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/ewf3K_Rn |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2135249274153668928 |
 
 </div>
+
+#### 📋 task [9] : Produce a Source-Grounded Feature Brief
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/84 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/erna4srw |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2135283741136236640 |
+
+</div>
+
+#### 📋 task [8] : Produce a Verified Content Pack
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/85 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/ecvUQwJg |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2135300341843247165 |
+
+</div>
+
+#### 📋 task [9] : Add a Styled Minimal API Slice (Part A)
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/92 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eN3GWMtg |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2135459433052529023 |
+
+</div>
+
+#### 📋 study [1] : Use Gemini files, Canvas, and a reusable Skill to transform a verified brief into an article, email
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/91 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eJmQXbFh |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2135455459742249108 |
 
 <br>
 
