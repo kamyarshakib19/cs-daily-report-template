@@ -165,7 +165,7 @@ eraee ro raftam.
 
 ---
 
-### جمعه (26 - 09 - 05)
+### جمعه (04 - 10 - 05)
 - **ساعت کاری امروز:** 0
 - **رضایت امروز:** [0]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** kheir
@@ -178,6 +178,17 @@ hich kari nakardam.
 
 hich kari nakardam.
 
+#### 📋 تسک / آیتم [شماره] : نام تسک
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/97 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/evww7kQH |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/kamyar_sha/status/2136330142486302783 |
+
+</div>
 <br>
 
 ---
